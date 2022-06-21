@@ -8,7 +8,7 @@ Date : 21.06.2022
 
 # Library choice
 
-In this wiki page, I will explain the different thoughts / choices I had for this project.
+In this wiki page, I will explain the different thoughts / choices I have made for this project.
 
 First of all, I had a bit of issue by choosing the library to use for the map, I started to use Google Maps for some weeks, taking information about it, start implementing it and then realize that need a google cloud account with a credit card. And I don't have a credit card.
 
@@ -36,6 +36,15 @@ I spent all my time in examples / samples of osmdroid or in the javadoc that I p
 When I got my map, I thought about the way to add some markers to it with a specific coordinate, so I looked the Osmdroid documentation with examples and I found the GeoPoint and Marker class.
 
 GeoPoint is using latitude and longitude coordinate that can allow me to place my markers anywhere.
+
+Then I've created a textview (android widget) to see if my coordinate were the good ones, I also add scroll event and zoom event to change the text dynamically. 
+Furthermore, it allows me the understand more about the event handling with components from the view.
+
+In the end, I removed these event to replace them by a OnPress event that will take place in one of the class I created.
+
+I have created 3 classes that manage the different component of the map like the MarkerManager, PolyLineManager and the DistanceManager.
+
+
 
 
 
