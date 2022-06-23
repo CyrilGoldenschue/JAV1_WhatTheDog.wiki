@@ -63,6 +63,7 @@ The project can evolute in many ways like :
 * Improving the polyline manager to put the markers on the front and not behind the line.
 * Round the value of the price depends on the currency (Currently we receive a price possibly not possible in CHF).
 * As said before, a form can be created to change the price per kilometers value to decrease or increase the price.
+* Allow the owner to change his default position on the map or to follow him by his GPS.
 
 # Conclusion
 
