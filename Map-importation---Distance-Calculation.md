@@ -35,6 +35,8 @@ I spent all my time in examples / samples of osmdroid or in the javadoc that I p
 
 When I got my map, I thought about the way to add some markers to it with a specific coordinate, so I looked the Osmdroid documentation with examples and I found the GeoPoint and Marker class.
 
+# Add Map component
+
 GeoPoint is using latitude and longitude coordinate that can allow me to place my markers anywhere.
 
 Then I've created a textview (android widget) to see if my coordinate were the good ones, I also add scroll event and zoom event to change the text dynamically. 
@@ -44,10 +46,9 @@ In the end, I removed these event to replace them by a OnPress event that will t
 
 I have created 3 classes that manage the different component of the map like the MarkerManager, PolyLineManager and the DistanceManager.
 
+It allows me to manage component in their own class to group all functions and make the code more structured.
 
-
-
-
+My OnPress event is situated in the MarkerCreator class, that call methods, functions and variables.
 
 # Sources
 
