@@ -50,6 +50,28 @@ It allows me to manage component in their own class to group all functions and m
 
 My OnPress event is situated in the MarkerCreator class, that call methods, functions and variables.
 
+# Text component
+
+Finally, I added a text area that contain the distance and price of the path.
+
+The path is calculated in the distance manager that takes two points and get the distance between them, it also contains the price per kilometers variable.
+
+The price per kilometers is set as a constant but for futur improvements, it's going to be set to a normal variable that we can update with a form.
+
+And then a function that verify the distance between these two points and the value from meters to kilometers.
+
+# Futur improvements
+
+The project can evolute in many ways like :
+
+* Improving the polyline manager to put the markers on the front and not behind the line.
+* Round the value of the price depends on the currency (Currently we receive a price possibly not possible in CHF).
+* As said before, a form can be created to change de price per kilometers value to decrease or increase the price.
+
+# Conclusion
+
+It has been a great project for me, even if I had a hard time to find a map to use (That is not Google Maps), that contains possible features which make the project's development easier and not makes me recreate the wheel.
+
 # Sources
 
 https://github.com/osmdroid/osmdroid
