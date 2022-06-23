@@ -34,17 +34,15 @@ I spent all my time in examples / samples of osmdroid or in the javadoc that I p
 When I got my map, I thought about the way to add some markers to it with a specific coordinate, so I looked the Osmdroid documentation with examples and I found the GeoPoint and Marker class.
 
 # Add Map component
-
 GeoPoint is using latitude and longitude coordinate that can allow me to place my markers anywhere.
 
-Then I've created a textview (android widget) to see if my coordinate were the good ones, I also add scroll event and zoom event to change the text dynamically. 
-Furthermore, it allows me the understand more about the event handling with components from the view.
+Then I've created a TextView (android widget) to see if my coordinate were the good ones, I also add scroll event and zoom event to change the text dynamically. Furthermore, it allows me to understand more about the event handling with components from the view.
 
-In the end, I removed these event to replace them by a OnPress event that will take place in one of the class I created.
+In the end, I removed these events to replace them by a OnPress event that will take place in one of the class I created.
 
 I have created 3 classes that manage the different component of the map like the MarkerManager, PolyLineManager and the DistanceManager.
 
-It allows me to manage component in their own class to group all functions and make the code more structured.
+It allows me to manage a component in their own class to group all functions and make the code more structured.
 
 My OnPress event is situated in the MarkerCreator class, that call methods, functions and variables.
 
@@ -54,17 +52,17 @@ Finally, I added a text area that contain the distance and price of the path.
 
 The path is calculated in the distance manager that takes two points and get the distance between them, it also contains the price per kilometers variable.
 
-The price per kilometers is set as a constant but for futur improvements, it's going to be set to a normal variable that we can update with a form.
+The price per kilometers is set as a constant but for future improvements, it's going to be set to a normal variable that we can update with a form.
 
 And then a function that verify the distance between these two points and the value from meters to kilometers.
 
-# Futur improvements
+# Future improvements
 
 The project can evolute in many ways like :
 
 * Improving the polyline manager to put the markers on the front and not behind the line.
 * Round the value of the price depends on the currency (Currently we receive a price possibly not possible in CHF).
-* As said before, a form can be created to change de price per kilometers value to decrease or increase the price.
+* As said before, a form can be created to change the price per kilometers value to decrease or increase the price.
 
 # Conclusion
 
