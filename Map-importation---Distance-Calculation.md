@@ -2,13 +2,11 @@
 
 Author : Mathieu RABOT
 
-Description : Project explanation
+Description : Thoughts / choices made for this project.
 
 Date : 21.06.2022
 
 # Library choice
-
-In this wiki page, I will explain the different thoughts / choices I have made for this project.
 
 First of all, I had a bit of issue by choosing the library to use for the map, I started to use Google Maps for some weeks, taking information about it, start implementing it and then realize that need a google cloud account with a credit card. And I don't have a credit card.
 
